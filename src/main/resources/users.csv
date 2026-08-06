@@ -1,0 +1,6 @@
+id,name,password,role,pantryId
+1,Alice,alice123,coordinator,101
+2,Bob,bob123,requester,0
+3,Charlie,charlie123,requester,0
+4,David,david123,coordinator,102
+5,Emma,emma123,requester,0
