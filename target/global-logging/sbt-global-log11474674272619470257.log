@@ -1,0 +1,17 @@
+[debug] > Exec(sbt clean, Some(24f052b3-b06c-445d-833f-a0f1e4587dc7), Some(CommandSource(console0)))
+[error] Expected ID character
+[error] Not a valid command: sbt (similar: set, last, boot)
+[error] Expected 'sbtRebootNetwork'
+[error] Expected <unspecified>
+[error] Expected '@scalaBinaryVersion='
+[error] Expected project ID
+[error] Expected key
+[error] Not a valid key: sbt (similar: test, state, ivySbt)
+[error] Expected 'sbtPromptChannel'
+[error] Expected 'sbtRebootImpl'
+[error] Expected 'sbtReportResult'
+[error] Expected 'sbtMapExec'
+[error] Expected 'sbtCompleteExec'
+[error] sbt clean
+[error]    ^
+[debug] > Exec(shell, None, None)

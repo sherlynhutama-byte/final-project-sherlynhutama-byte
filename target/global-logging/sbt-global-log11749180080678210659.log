@@ -1,0 +1,18 @@
+[debug] > Exec(sbt compile, Some(3f04f78f-af6d-4cb4-a60e-4fe1d8e75ffe), Some(CommandSource(console0)))
+[error] Expected ID character
+[error] Not a valid command: sbt (similar: set, last, boot)
+[error] Expected 'sbtRebootNetwork'
+[error] Expected <unspecified>
+[error] Expected '@scalaBinaryVersion='
+[error] Expected project ID
+[error] Expected key
+[error] Not a valid key: sbt (similar: test, state, ivySbt)
+[error] Expected 'sbtPromptChannel'
+[error] Expected 'sbtRebootImpl'
+[error] Expected 'sbtReportResult'
+[error] Expected 'sbtMapExec'
+[error] Expected 'sbtCompleteExec'
+[error] sbt compile
+[error]    ^
+[debug] > Exec(shell, None, None)
+[debug] Forcing garbage collection...
