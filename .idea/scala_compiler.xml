@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="Final Project,Final Project.main,Final Project.test,ScalaFXProject,ScalaFXProject.main,ScalaFXProject.test,Sherlyn Callista Hutama PRibadi PRG2104-P12,Sherlyn Callista Hutama PRibadi PRG2104-P12.main,Sherlyn Callista Hutama PRibadi PRG2104-P12.test,final-project,final-project.main,final-project.test,final-project_7957,final-project_7957.main,final-project_7957.test,final-project_9160,final-project_9160.main,final-project_9160.test,sherlyn-callista-hutama-pribadi-prg2104-p12_9126,sherlyn-callista-hutama-pribadi-prg2104-p12_9126.main,sherlyn-callista-hutama-pribadi-prg2104-p12_9126.test" />
+  </component>
+</project>

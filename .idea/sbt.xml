@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaSbtSettings">
+    <option name="linkedExternalProjectsSettings">
+      <SbtProjectSettings>
+        <option name="converterVersion" value="2" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="C:\PRG2104\Final\Final-Project" />
+            <option value="C:\PRG2104\Final\Final-Project\project" />
+          </set>
+        </option>
+        <option name="sbtVersion" value="2.0.4" />
+      </SbtProjectSettings>
+      <SbtProjectSettings>
+        <option name="converterVersion" value="2" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/../../PRG2104-P12/Sherlyn Callista Hutama PRibadi PRG2104-P12" />
+        <option name="modules">
+          <set>
+            <option value="C:\PRG2104\PRG2104-P12\Sherlyn Callista Hutama PRibadi PRG2104-P12" />
+            <option value="C:\PRG2104\PRG2104-P12\Sherlyn Callista Hutama PRibadi PRG2104-P12\project" />
+          </set>
+        </option>
+        <option name="sbtVersion" value="2.0.5" />
+        <option name="separateProdAndTestSourcesIsExplicit" value="true" />
+      </SbtProjectSettings>
+    </option>
+  </component>
+</project>
